@@ -31,7 +31,7 @@ See https://speech-to-text.labs.loc.gov/ for the current public release.
     afc1941004_sr01a	english	"Man-on-the-Street," Washington, D.C., December 8, 1941	https://www.loc.gov/item/afc1941004_sr01/	s3://my-source-bucket/afc/afc1941004/afc1941004_sr01a/afc1941004_sr01a.mp3	https://cdn.loc.gov/service/afc/afc1941004/afc1941004_sr01a/afc1941004_sr01a.mp3
     ```
 
-1. Submit the items for transcription. Plese note that this is the point where you will incur charges for the service.
+1. Submit the items for transcription. Please note that this is the point where you will incur charges for the service.
 
     ```shell
     $ pipenv run python transcribe-items.py my-items.tsv
